@@ -154,6 +154,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Blair Schulman wrote <a href="https://hyperallergic.com/an-artist-run-bottled-water-museum-springs-up-in-kansas-city/">an article</a> about the last public installation of the museum for Hyperallergic.</p>
 <p><img src="museum-bottled-water-04.jpeg" class="img-fluid quarto-figure quarto-figure-left"> The Museum of Bottled Water was a collaborative effort. Tim Harte created the soundtrack for the museum. Elvis Achelpohl was the chief architect. Seth Johnson did the graphic design. Hadley Clark made the docent’s uniform. EG Schempf documented the installations. Charlie Miley illustrated some of the collection. Lacey Wozny assisted with project management. Adam Crowley assisted with preparations work. Elliot Oliver consulted about insurance. I tried to celebrate the collaborative reality of the project by hanging a banner with the museum’s logo surrounded by the logos of the team. Amy Frogpockets emborydered the banner. <img src="images/museum-bottled-water-02.jpeg" class="img-fluid quarto-figure quarto-figure-left"> The Museum is currently on hiatus and our collection in long-term storage as we contemplate the next iteration of the project.</p>
 <p>That said, new items are occasionally added to the collection.</p>
+<p><a href="Writing/Proud-American-Water.html">Proud American Water</a></p>
 
 
 
@@ -231,7 +232,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/n-j-wilson\.github\.io\/vernacular_shelving\/");
+        var filterRegex = new RegExp('/' + window.location.host + '/');
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

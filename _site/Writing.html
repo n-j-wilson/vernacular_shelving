@@ -147,6 +147,8 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<p><a href="Writing/Transcription.html">Transcrioption A Novel</a></p>
+<p><a href="Writing/Westerns.html">15 Westerns</a></p>
 <p><a href="Writing/Paul-Johnson-s-Napoleon.html">Paul Johnson’s Napoleon</a></p>
 <p><a href="Writing/Introduction-to-Economic-Basis-of-New-Society.html">An Introduction to the Economic Basis of the New Society</a></p>
 <p><a href="Writing/Concord-Hymn.html">Concord Hymn</a></p>
@@ -228,7 +230,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/n-j-wilson\.github\.io\/vernacular_shelving\/");
+        var filterRegex = new RegExp('/' + window.location.host + '/');
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
