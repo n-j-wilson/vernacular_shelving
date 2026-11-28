@@ -1,12 +1,12 @@
 {
     "left": {
         "splitterpos": 225,
-        "topwindowstate": "HIDE",
-        "panelheight": 556,
+        "topwindowstate": "NORMAL",
+        "panelheight": 557,
         "windowheight": 594
     },
     "right": {
-        "splitterpos": 299,
+        "splitterpos": 251,
         "topwindowstate": "NORMAL",
         "panelheight": 557,
         "windowheight": 594

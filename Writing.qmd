@@ -6,12 +6,14 @@ format:
     mainfont: "Georgia"
 ---
 
+[Transcrioption A Novel](Writing/Transcription.html)
+
+[15 Westerns](Writing/Westerns.html)
+
 [Paul Johnson's Napoleon](Writing/Paul-Johnson-s-Napoleon.html)
 
 [An Introduction to the Economic Basis of the New Society](Writing/Introduction-to-Economic-Basis-of-New-Society.html)
 
 [Concord Hymn](Writing/Concord-Hymn.html)
 
-[Gallery Walk 1/2026](Writing/gallery walk.html)
-
-
+[Gallery Walk 1/2026](Writing/gallery%20walk.html)
