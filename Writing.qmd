@@ -4,9 +4,14 @@ title: "Writing"
 format:
   html:
     mainfont: "Georgia"
+    fontsize: 16pt
 ---
 
-[Transcrioption A Novel](Writing/Transcription.html)
+[November Movies](Writing/Novemeber-Books.html)
+
+[November Books](Writing/November-Books.html)
+
+[Transcription A Novel](Writing/Transcription.html)
 
 [15 Westerns](Writing/Westerns.html)
 

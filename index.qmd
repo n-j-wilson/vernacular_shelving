@@ -4,6 +4,7 @@ navbar: false
 format:
   html:
     mainfont: "Georgia"
+    fontsize: 16pt
 ---
 
 The digital archive of Neal J. Wilson.
