@@ -7,7 +7,7 @@ format:
     fontsize: 16pt
 ---
 
-[November Movies](Writing/Novemeber-Books.html)
+[November Movies](Writing/Novemeber-Movies.html)
 
 [November Books](Writing/November-Books.html)
 
@@ -15,9 +15,13 @@ format:
 
 [15 Westerns](Writing/Westerns.html)
 
-[The Four Spent the Day Together](Writing/The-Four-Spent-the-Day-Together.html)
+[October Movies](Writing/October-Movies.html)
+
+[October Books](Writing/October-books.html)
 
 [Paul Johnson's Napoleon](Writing/Paul-Johnson-s-Napoleon.html)
+
+[The Four Spent the Day Together](Writing/The-Four-Spent-the-Day-Together.html)
 
 [An Introduction to the Economic Basis of the New Society](Writing/Introduction-to-Economic-Basis-of-New-Society.html)
 
