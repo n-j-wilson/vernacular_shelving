@@ -21,6 +21,12 @@ format:
 
 [Paul Johnson's Napoleon](Writing/Paul-Johnson-s-Napoleon.html)
 
+[September-Movies](Writing/September-Movies.html)
+
+[September-Books](Writing/September-books.html)
+
+[Shadow Ticket](Writing/Shadow-Ticket.html)
+
 [The Four Spent the Day Together](Writing/The-Four-Spent-the-Day-Together.html)
 
 [An Introduction to the Economic Basis of the New Society](Writing/Introduction-to-Economic-Basis-of-New-Society.html)
