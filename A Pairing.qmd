@@ -1,5 +1,4 @@
 ---
-title: "a pairing"
 format:
   html:
     mainfont: "Georgia"
